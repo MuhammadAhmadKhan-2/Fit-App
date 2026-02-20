@@ -1,0 +1,52 @@
+FitForge React Native App - Feature Summary
+===========================================
+
+1. Navigation Structure
+----------------------
+- Implemented a Drawer Navigator using @react-navigation/drawer.
+- The drawer contains three screens: Home, Landing Page, and Profile.
+- Navigation is set up in app/_layout.tsx, importing screens from app/components/.
+
+2. Home Screen (app/components/Home.tsx)
+----------------------------------------
+- Displays a welcome message and a subtitle.
+- Shows four sample workout routines:
+  * Core Stability and Strength
+  * Lower Body Blast
+  * Upper Body Power
+  * Full-Body Strength Builder
+- Each routine is displayed as a styled card with a list of exercises.
+
+3. Landing Page (app/components/LandingPage.tsx)
+------------------------------------------------
+- Displays the FitForge logo and app name.
+- Hero section with motivational headings and a 'Get Started' button.
+- Four feature cards describing app benefits.
+- The 'Get Started' button navigates to the Profile screen using React Navigation.
+- Uses the FitLogo.png asset (copied from the web app assets).
+
+4. Profile Screen (app/components/Profile.tsx)
+----------------------------------------------
+- Displays a profile picture (placeholder image from GitHub).
+- Input for username.
+- Input for current weight (kg).
+- Input for height (cm).
+- Real-time BMI calculation and display using the formula:
+  BMI = weight / ((height / 100) ** 2)
+- All fields are styled for a dark theme and mobile-friendly layout.
+
+5. File Organization
+--------------------
+- All main screens (Home, LandingPage, Profile) are in app/components/.
+- Assets (like FitLogo.png) are in app/assets/images/.
+- Navigation is managed in app/_layout.tsx.
+
+6. Additional Notes
+-------------------
+- All navigation and UI are implemented using React Native components and best practices.
+- The app is structured for easy extension (add more screens, features, or navigation options as needed).
+- All features are tested for navigation and UI consistency.
+
+---
+
+If you need further customization, enhancements, or explanations for any part of the code, let me know! 

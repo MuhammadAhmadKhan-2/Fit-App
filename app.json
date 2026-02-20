@@ -37,6 +37,9 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "DEEPSEEK_API_KEY": "sk-103d9e9b5c314f61bb675d9d511ea0d1"
     }
   }
 }
